@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    line-height: 5rem; /*makes the text come down inside the existing line*/
+
+}
+
+.choice{
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.choice:hover{
+/*    opacity:0.5;   reduces the opacity of the images when went*/
+    cursor: pointer; /* makes the cursor to a hand shaped*/
+    background-color: #081b31;
+
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover; /* makes the image not look stretchy */
+    border-radius: 50%;
+}
+
+.choices{
+    display: flex ; /* to make the images all come in one line*/
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 5rem;
+
+}
+
+.score-board{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap:27%;
+    
+}
+#user-score,#computer-score{
+    font-size: 4rem;
+}
+
+#message{
+    display: inline; /* removes entire screen backhground color with only the part of text */
+    padding: 1rem;
+    border-radius: 20px;
+    background-color: #081b31;
+    color: white;
+    margin-top: 6rem;
+    height: 5rem;
+    font-size: 2rem;
+    line-height:10rem;
+
+}
